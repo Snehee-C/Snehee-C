@@ -24,7 +24,6 @@ Senior Data Scientist in Mumbai. I lead platform engineering at **InSync Analyti
 | [Smart-City-Layout-Generator](https://github.com/Snehee-C/Smart-City-Layout-Generator) | Automatic city layout algorithm. IEEE 2024, L&T hackathon runner-up |
 | [Transportation-Problem-Algorithms](https://github.com/Snehee-C/Transportation-Problem-Algorithms) | Transportation methods extending our IEEE paper |
 | [SNLP-Projects](https://github.com/Snehee-C/SNLP-Projects) | NLP from bag-of-words to transformers and semantic search |
-| [Deep-Learning-Projects](https://github.com/Snehee-C/Deep-Learning-Projects) | Neural network coursework |
 | [E-Voting-Application-Django](https://github.com/Snehee-C/E-Voting-Application-Django) | Django voting web app |
 
 ## Background
