@@ -1,22 +1,22 @@
-# Hey, I'm Snehee 👋
+# Hey, I'm Snehee
 
 Senior Data Scientist in Mumbai. I lead platform engineering at **InSync Analytics**, where I'm building **WEAVE**, an agentic AI Excel add-in that lets buyside analysts query and update financial models with multi-agent LLMs. I also teach databases at **NMIMS** as a Visiting Professor.
 
 ## What I'm up to
 
-- 🤖 **Agentic AI:** multi-agent systems with Google ADK and MCP
-- 🏗️ **Data infrastructure:** led a rebuild from MSSQL to open source (10× faster writes, ~400% faster queries, ~75% less storage) and a FastAPI layer that took responses from ~30s to ~5s
-- 🎓 **Teaching:** Database Management Systems and Modern Application Development to ~180 students
+- **Agentic AI:** multi-agent systems with Google ADK and MCP
+- **Data infrastructure:** led a rebuild from MSSQL to open source (10x faster writes, ~400% faster queries, ~75% less storage) and a FastAPI layer that took responses from ~30s to ~5s
+- **Teaching:** Database Management Systems and Modern Application Development to ~180 students
 
 ## Toolbox
 
-**AI:** LLMs · Agentic AI · Google ADK · MCP · Multi-agent systems
-**ML:** Regression · Time series · Clustering · Uncertainty quantification · Neural networks
-**Backend & Data:** Python · SQL · FastAPI · Polars · Airflow · Docker
-**Databases & Cloud:** PostgreSQL · ClickHouse · Snowflake · MySQL · AWS
-**BI:** Tableau · Power BI · Excel
+**AI:** LLMs, Agentic AI, Google ADK, MCP, Multi-agent systems  
+**ML:** Regression, Time series, Clustering, Uncertainty quantification, Neural networks  
+**Backend and Data:** Python, SQL, FastAPI, Polars, Airflow, Docker  
+**Databases and Cloud:** PostgreSQL, ClickHouse, Snowflake, MySQL, AWS  
+**BI:** Tableau, Power BI, Excel
 
-## Pinned work
+## Selected work
 
 | Project | What it is |
 |---|---|
